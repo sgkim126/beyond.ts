@@ -35,7 +35,7 @@
     "mpromise": "^0.5.4",
     "node-uuid": "^1.4.3",
     "sfuture": "0.6.0",
-    "underscore": "1.7.0"
+    "underscore": "1.13.8"
   },
   "devDependencies": {
     "gulp": "^3.8.11",
